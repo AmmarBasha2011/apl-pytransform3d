@@ -1,20 +1,20 @@
 {
-  "name": "pytransform3d",
-  "package": "pytransform3d",
-  "version": "1.0.0",
-  "title": "مكتبة pytransform3d — مكتبة pytransform3d للغة APL للغة APL",
-  "description": "مكتبة pytransform3d للغة APL. كلمات عربية للغة APL تلف حزمة pytransform3d.",
-  "entry": "pytransform3d_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytransform3d"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytransform3d"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytransform3d"
+ "name": "pytransform3d",
+ "package": "pytransform3d",
+ "version": "1.0.0",
+ "title": "مكتبة pytransform3d للغة APL",
+ "description": "مكتبة pytransform3d للغة APL. كلمات عربية للغة APL تلف حزمة pytransform3d.",
+ "entry": "pytransform3d_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytransform3d"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytransform3d"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytransform3d"
 }
