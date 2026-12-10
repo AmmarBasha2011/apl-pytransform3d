@@ -3,7 +3,7 @@
  "package": "pytransform3d",
  "version": "1.0.0",
  "title": "مكتبة pytransform3d للغة APL",
- "description": "مكتبة pytransform3d للغة APL. كلمات عربية للغة APL تلف حزمة pytransform3d.",
+ "description": "تحويلات ثلاثية الأبعاد بأسماء عربية: الكاميرات والإحداثيات وURDF.",
  "entry": "pytransform3d_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
